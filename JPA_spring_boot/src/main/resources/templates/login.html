@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+  * {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    max-width: 380px;
+    margin: 70px auto;
+    padding: 0 20px;
+    background-color: #f6f7f4;
+    color: #2c3531;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+    font-weight: 600;
+    text-align: center;
+    color: #1f2d27;
+    margin-bottom: 24px;
+  }
+
+  form {
+    background-color: #ffffff;
+    padding: 28px 24px;
+    border: 1px solid #dfe5df;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(31, 45, 39, 0.04);
+  }
+
+  label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: #4a5d54;
+    margin-bottom: 6px;
+  }
+
+  input[type="text"],
+  input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    background-color: #fbfcfb;
+    border: 1px solid #cfd8d1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #2c3531;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+
+  input[type="text"]:focus,
+  input[type="password"]:focus {
+    outline: none;
+    border-color: #4f7766;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(79, 119, 102, 0.14);
+  }
+
+  input[type="submit"] {
+    width: 100%;
+    padding: 11px;
+    background-color: #3d6353;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+
+  input[type="submit"]:hover {
+    background-color: #2f4f42;
+  }
+</style>
+</head>
+<body>
+	<h2>Login First To Register Product </h2>
+	<form action="login" method="post">
+		<div>
+			<label>Username : </label>
+			<input type="text" name="username" required="required"> <br> <br>
+		</div>
+		<div>
+			<label>Password : </label>
+			<input type="password" name="password" required="required"> <br> <br>
+		</div>
+		<input type="submit" value="Login">
+	</form>
+</body>
+</html>

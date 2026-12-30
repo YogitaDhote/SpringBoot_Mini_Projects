@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+  * {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    max-width: 380px;
+    margin: 80px auto;
+    padding: 32px 24px;
+    background-color: #ffffff;
+    border: 1px solid #dfe5df;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(31, 45, 39, 0.04);
+    text-align: center;
+    color: #2c3531;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1f2d27;
+    margin: 0;
+  }
+
+  a {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: background-color 0.2s, border-color 0.2s;
+  }
+
+  a:first-of-type {
+    background-color: #3d6353;
+    color: #ffffff;
+  }
+
+  a:first-of-type:hover {
+    background-color: #2f4f42;
+  }
+
+  a:last-of-type {
+    background-color: #f6f7f4;
+    color: #2c3531;
+    border: 1px solid #cfd8d1;
+  }
+
+  a:last-of-type:hover {
+    background-color: #ebeee9;
+    border-color: #b8c4bc;
+  }
+</style>
+
+</head>
+<body>
+	<h2 th:text="${msg}"></h2>
+	<br> <br>
+	<a href="index">+ Add New Product </a>
+	<br> <br>
+	<a href="view">View All Product </a>
+</body>
+</html>

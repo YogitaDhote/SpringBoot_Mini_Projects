@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+  * {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 0 20px;
+    color: #222;
+    background-color: #fafafa;
+  }
+
+  h2 {
+    font-weight: 600;
+    margin: 8px 0;
+    color: #111;
+  }
+
+  h2:first-of-type {
+    color: #555;
+    font-size: 1rem;
+  }
+
+  form {
+    background: #fff;
+    padding: 24px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+  }
+
+  label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    color: #444;
+  }
+
+  input[type="text"],
+  input[type="number"] {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95rem;
+  }
+
+  input[type="text"]:focus,
+  input[type="number"]:focus {
+    outline: none;
+    border-color: #2563eb;
+  }
+
+  input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+
+  input[type="submit"]:hover {
+    background-color: #1d4ed8;
+  }
+
+  button {
+    width: 100%;
+    padding: 10px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background-color: #f3f4f6;
+  }
+
+  button a {
+    text-decoration: none;
+    color: #222;
+    display: block;
+    font-size: 0.95rem;
+  }
+</style>
+</head>
+<body>
+	<h2 th:text="${name}"></h2> <h2> Welcome To Product Registration </h2>
+	<h2>Product Registration</h2> <br>
+	<form action="/save" method="post">
+		<div>
+			<label>Product Name: </label> <input type="text" name="pname"
+				required="required">
+		</div>
+		<br>
+		<div>
+			<label>Product price</label> 
+			<input type="number" name="price" step="0.01" required="required">
+		</div>
+		<br>
+		<div>
+			<label>Product Quantity :</label>
+			<input type="number" name="quantity" required="required">
+		</div>
+		<br>
+		<input type="submit" value="Register Product"> 
+	</form>
+	<br> <br>
+	<button><a href="view">VIew All Products </a></button>
+</body>
+</html>

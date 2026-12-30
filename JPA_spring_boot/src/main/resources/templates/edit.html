@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Product</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+
+      body {
+        max-width: 400px;
+        margin: 60px auto;
+        padding: 0 20px;
+        background-color: #f6f7f4;
+        color: #2c3531;
+      }
+
+      h2 {
+        font-size: 1.35rem;
+        font-weight: 600;
+        text-align: center;
+        color: #1f2d27;
+        margin-bottom: 24px;
+      }
+
+      form {
+        background-color: #ffffff;
+        padding: 28px 24px;
+        border: 1px solid #dfe5df;
+        border-radius: 10px;
+        box-shadow: 0 4px 16px rgba(31, 45, 39, 0.04);
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: #4a5d54;
+      }
+
+      input[type="text"],
+      input[type="number"] {
+        display: block;
+        width: 100%;
+        margin-top: 6px;
+        padding: 10px 12px;
+        background-color: #fbfcfb;
+        border: 1px solid #cfd8d1;
+        border-radius: 6px;
+        font-size: 0.95rem;
+        color: #2c3531;
+        transition: border-color 0.2s, box-shadow 0.2s;
+      }
+
+      input[type="text"]:focus,
+      input[type="number"]:focus {
+        outline: none;
+        border-color: #4f7766;
+        background-color: #ffffff;
+        box-shadow: 0 0 0 3px rgba(79, 119, 102, 0.14);
+      }
+
+      input[type="submit"] {
+        width: 100%;
+        padding: 11px;
+        background-color: #3d6353;
+        color: #ffffff;
+        border: none;
+        border-radius: 6px;
+        font-size: 0.95rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+
+      input[type="submit"]:hover {
+        background-color: #2f4f42;
+      }
+
+      body > a {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        text-align: center;
+        background-color: #ffffff;
+        color: #2c3531;
+        border: 1px solid #cfd8d1;
+        border-radius: 6px;
+        text-decoration: none;
+        font-size: 0.93rem;
+        font-weight: 500;
+        transition: background-color 0.2s, border-color 0.2s;
+      }
+
+      body > a:hover {
+        background-color: #ebeee9;
+        border-color: #b8c4bc;
+      }
+    </style>
+</head>
+<body>
+
+    <h2>Edit Product Details</h2>
+
+    <form action="/update" method="post">
+
+        <input type="hidden" name="pid"
+               th:value="${product.pid}">
+
+        Product Name:
+        <input type="text" name="pname"
+               th:value="${product.pname}" required>
+
+        <br><br>
+
+        Product Price:
+        <input type="number" name="price"
+               step="0.01" th:value="${product.price}" required>
+
+        <br><br>
+
+        Product Quantity:
+        <input type="number" name="quantity"
+               th:value="${product.quantity}" required>
+
+        <br><br>
+
+        <input type="submit" value="Update Product">
+
+    </form>
+
+    <br>
+
+    <a href="/view">Back to Product List</a>
+
+</body>
+</html>
